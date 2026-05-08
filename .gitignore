@@ -1,3 +1,6 @@
+# ChromaDB vector store (generated at runtime, can be large)
+chroma_db/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
